@@ -8,608 +8,760 @@
     <link rel="stylesheet" href="css/style.css ">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        body,
+        html {
+            overflow-x: hidden !important;
+        }
+    </style>
 </head>
 
 <body>
     <!-- header start  -->
-    <header>
-        <div class="header_container">
-            <!-- logo  -->
-            <div class="logo">
+    <header class="container py-2 ">
+        <div class="row align-items-center justify-content-between">
+
+            <!-- Logo -->
+            <div class="col-auto">
                 <a href="index.html">
-                    <img src="img/Ws_Logo 1.svg" alt="Logo" />
+                    <img src="img/Ws_Logo 1.svg" alt="Logo" class="img-fluid" style="max-height: 50px;">
                 </a>
             </div>
 
-            <!-- chating_box  -->
-            <div class="chating_box">
-                <button class="chat_box">
-                    <img src="img/chat_image.png" alt="" width="16.67px" height="16.67px" />
+            <!-- Chat + Call Buttons -->
+            <div class="col-auto d-flex gap-2">
+                <button class="chat_box d-flex align-items-center gap-1 px-3 py-2">
+                    <img src="img/chat_image.png" alt="" width="17" height="17">
                     Chat with Us
                 </button>
-                <button class="call_us">Call Us</button>
+
+                <button class="call_us px-3 py-2">
+                    Call Us
+                </button>
             </div>
+
         </div>
     </header>
+
 
     <!-- header end  -->
     <!-- section start -->
     <section>
         <!-- section_1  start -->
-        <div class="section_1">
-            <div class="section_1_container">
-                <!-- section_1_left start -->
-                <div class="section_1_left">
-                    <div class="Digital_Marketing">
-                        Career Opportunities in
-                        <span style="color: #0ACEFE;">
-                            Digital Marketing
-                            <img src="img/banner logo .png" alt="">
-                        </span>
-                    </div>
+        <div class="section_1 py-4">
+            <div class="container">
+                <div class="row align-items-center">
 
-                    <div class="Digital_Marketing_1">
-                        Digital marketing course so good, you only pay-after-placement
-                    </div>
+                    <!-- Left Section -->
+                    <div class="col-lg-7 col-md-7 col-12 mb-4">
 
-                    <div class="Digital_Marketing_2">
-                        <div class="Digital_Marketing_2_box1">
-                            <img src="img/Frame1.png .png" alt="" width="24px" height="24px">
-                            Specialization: Performance Marketing
+                        <div class="Digital_Marketing">
+                            Career Opportunities in
+                            <span style="color: #0ACEFE;">
+                                Digital Marketing
+                                <img src="img/banner logo .png" class="img-fluid" alt="">
+                            </span>
                         </div>
-                        <div class="Digital_Marketing_2_box2">
-                            <img src="img/Frame1.png .png" alt="" width="24px" height="24px">
-                            Min salary of Rs 4.5 LPA
+
+                        <div class="Digital_Marketing_1">
+                            Digital marketing course so good, you only pay-after-placement
                         </div>
-                        <div class="Digital_Marketing_2_box2">
-                            <img src="img/Frame1.png .png" alt="" width="24px" height="24px">
-                            50 seats only
+
+                        <div class="Digital_Marketing_2">
+                            <div class="Digital_Marketing_2_box1 d-flex align-items-center gap-2">
+                                <img src="img/Frame1.png .png" width="24" class="img-fluid" alt="">
+                                Specialization: Performance Marketing
+                            </div>
+
+                            <div class="Digital_Marketing_2_box2 d-flex align-items-center gap-2">
+                                <img src="img/Frame1.png .png" width="24" class="img-fluid" alt="">
+                                Min salary of Rs 4.5 LPA
+                            </div>
+
+                            <div class="Digital_Marketing_2_box2 d-flex align-items-center gap-2">
+                                <img src="img/Frame1.png .png" width="24" class="img-fluid" alt="">
+                                50 seats only
+                            </div>
                         </div>
+
+                        <div class="button_box d-flex flex-wrap gap-3 mt-3">
+                            <button class="button_box1">Book 2 Days Demo</button>
+
+                            <button class="button_box2 d-flex align-items-center gap-2">
+                                <img src="img/download.png 1.png" width="24" class="img-fluid" alt="">
+                                Download Curriculum
+                            </button>
+                        </div>
+
                     </div>
 
-                    <div class="button_box">
-                        <button class="button_box1">Book 2 Days Demo</button>
-                        <button class="button_box2">
-                            <img src="img/download.png 1.png" alt="" width="24px" height="24px">
-                            Download Curriculum
-                        </button>
-                    </div>
-                </div>
-                <!-- section_1_left end -->
+                    <!-- Right Section (Form) -->
+                    <div class="col-lg-5 col-md-5 col-12">
+                        <div class="section_1_right_1 p-4">
+                            <div class="forum">
+                                <div class="forum_1">
 
-                <!-- section_1_right start -->
-                <div class="section_1_right">
-                    <div class="section_1_right_1">
-                        <div class="forum">
-                            <div class="forum_1">
-                                <label class="name">Name</label>
-                                <input type="text" id="name" name="name" required placeholder="Enter your name">
+                                    <label class="name">Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="Enter your name">
 
-                                <label class="name">Email</label>
-                                <input type="email" id="email" name="email" required placeholder="Enter your Email">
+                                    <label class="name">Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="Enter your Email">
 
-                                <label class="name" style="width: 103px;">Mobile Number</label>
-                                <div class="number_input">
-                                    <input type="number" id="number" name="number" required
-                                        placeholder="Enter your mobile number">
+                                    <label class="name">Mobile Number</label>
+                                    <div class="number_input">
+                                        <input type="number" id="number" name="number" required
+                                            placeholder="Enter your mobile number">
+                                    </div>
+
+                                    <button class="submit" type="submit">Register Now</button>
+
                                 </div>
-
-                                <button class="submit" type="submit" required>Register Now</button>
                             </div>
                         </div>
                     </div>
+
                 </div>
-                <!-- section_1_right end -->
             </div>
         </div>
+
 
         <!-- section_2 start -->
-        <div class="section_2">
-            <div class="section_2_container">
-                <div class="section_2_box">
-                    <span>1000+</span>
-                    <div class="Students_Trained">Students Trained</div>
-                </div>
-                <div class="section_2_box">
-                    <span>₹4.5 LPA</span>
-                    <div class="Students_Trained">Students Trained</div>
-                </div>
-                <div class="section_2_box">
-                    <span>320+</span>
-                    <div class="Students_Trained">Recruiting Partners</div>
-                </div>
-                <div class="section_2_box">
-                    <span>10:00 am</span>
-                    <div class="Students_Trained">Program Timings</div>
-                </div>
-                <div class="section_2_box">
-                    <span>11th May</span>
-                    <div class="Students_Trained">Next Batch Starts</div>
+        <div class="section_2 py-4">
+            <div class="container">
+                <div class="row text-center">
+
+                    <div class="col-lg-2 col-md-4 col-6 mb-3">
+                        <div class="section_2_box">
+                            <span>1000+</span>
+                            <div class="Students_Trained">Students Trained</div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-4 col-6 mb-3">
+                        <div class="section_2_box">
+                            <span>₹4.5 LPA</span>
+                            <div class="Students_Trained">Min Salary Offered</div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-4 col-6 mb-3">
+                        <div class="section_2_box">
+                            <span>320+</span>
+                            <div class="Students_Trained">Recruiting Partners</div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-4 col-6 mb-3">
+                        <div class="section_2_box">
+                            <span>10:00 am</span>
+                            <div class="Students_Trained">Program Timings</div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-4 col-6 mb-3">
+                        <div class="section_2_box">
+                            <span>11th May</span>
+                            <div class="Students_Trained">Next Batch Starts</div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </div>
-
 
         <!-- section_2 end -->
         <!-- section_3 start -->
-        <div class="section_3">
-            <div class="section_3_container">
+        <div class="section_3 py-5">
+            <div class="container text-center">
+
                 <h1>Key Highlights of the Course</h1>
-                <h2>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.
+                <h2 class="mb-4">
+                    Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.
                 </h2>
-                <div class="section_3_box">
-                    <div class="course">
-                        <img src="img/course1.png" alt="" width="86px" height="86px">
-                        <div class="course_1" style="width: 206px; height: 82px;">
-                            <span>Assignments & Modules tests</span>
-                            <h2>Test your knowledge</h2>
 
+                <!-- Row 1 -->
+                <div class="row g-4 justify-content-center">
 
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="course d-flex gap-3 align-items-center">
+                            <img src="img/course1.png" class="img-fluid" width="86" alt="">
+                            <div class="course_1">
+                                <span>Assignments & Modules tests</span>
+                                <h2>Test your knowledge</h2>
+                            </div>
                         </div>
-
-                    </div>
-                    <div class="course">
-                        <img src="img/course2.png" alt="" width="86px" height="86px">
-                        <div class="course_1" style="width: 215px; height: 82px;">
-                            <span>Industry-recognized Certification</span>
-                            <h2>Stand out to your professional</h2>
-
-
-                        </div>
-
-                    </div>
-                    <div class="course">
-                        <img src="img/course3.png" alt="" width="86px" height="86px">
-                        <div class="course_1" style="width: 219px; height: 82px;">
-                            <span>Live classes & recorded lectures</span>
-                            <h2>Best of both worlds of learning</h2>
-
-
-                        </div>
-
                     </div>
 
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="course d-flex gap-3 align-items-center">
+                            <img src="img/course2.png" class="img-fluid" width="86" alt="">
+                            <div class="course_1">
+                                <span>Industry-recognized Certification</span>
+                                <h2>Stand out to your professional</h2>
+                            </div>
+                        </div>
+                    </div>
 
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="course d-flex gap-3 align-items-center">
+                            <img src="img/course3.png" class="img-fluid" width="86" alt="">
+                            <div class="course_1">
+                                <span>Live classes & recorded lectures</span>
+                                <h2>Best of both worlds of learning</h2>
+                            </div>
+                        </div>
+                    </div>
 
                 </div>
-                <div class="section_3_box" style="margin-top: 50px;">
-                    <div class="course">
-                        <img src="img/course4.png" alt="" width="86px" height="86px">
-                        <div class="course_1" style="width: 215px; height: 82px;">
-                            <span>Downloadable Content</span>
-                            <h2>With lifetime access</h2>
 
+                <!-- Row 2 -->
+                <div class="row g-4 justify-content-center mt-4">
 
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="course d-flex gap-3 align-items-center">
+                            <img src="img/course4.png" class="img-fluid" width="86" alt="">
+                            <div class="course_1">
+                                <span>Downloadable Content</span>
+                                <h2>With lifetime access</h2>
+                            </div>
                         </div>
-
-                    </div>
-                    <div class="course">
-                        <img src="img/course5.png" alt="" width="86px" height="86px">
-                        <div class="course_1" style="width: 215px; height: 82px;">
-                            <span>6 Industry level projects</span>
-                            <h2>Get practical skills</h2>
-
-
-                        </div>
-
-                    </div>
-                    <div class="course">
-                        <img src="img/course6.png" alt="" width="86px" height="86px">
-                        <div class="course_1" style="width: 215px; height: 82px;">
-                            <span>4 Live Doubt clearing Session</span>
-                            <h2>Gain a clear understanding</h2>
-
-
-                        </div>
-
                     </div>
 
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="course d-flex gap-3 align-items-center">
+                            <img src="img/course5.png" class="img-fluid" width="86" alt="">
+                            <div class="course_1">
+                                <span>6 Industry level projects</span>
+                                <h2>Get practical skills</h2>
+                            </div>
+                        </div>
+                    </div>
 
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="course d-flex gap-3 align-items-center">
+                            <img src="img/course6.png" class="img-fluid" width="86" alt="">
+                            <div class="course_1">
+                                <span>4 Live Doubt clearing Session</span>
+                                <h2>Gain a clear understanding</h2>
+                            </div>
+                        </div>
+                    </div>
 
                 </div>
-                <button class="book_free_cls">
+
+                <button class="book_free_cls mt-5">
                     Book Free Class
                 </button>
 
             </div>
         </div>
+
         <!-- section_3 end -->
         <!-- section_4 start -->
-        <div class="section_4">
-            <div class="section_4_box">
-                Top career options in <span>Digital Marketing</span>
+        <!-- 🌟 Section 4 -->
+        <section class="py-5">
+            <div class="container">
+
+                <!-- Section Title -->
+                <div class="text-center mb-4">
+                    <h3 class="fw-bold">
+                        Top career options in <span class="text-primary">Digital Marketing</span>
+                    </h3>
+                    <p class="text-muted mt-2">
+                        Lorem ipsum dolor sit amet consectetur Imperdiet tellus ut ornare pharetra.
+                    </p>
+                </div>
+
+                <!-- Cards Row -->
+                <div class="row g-4">
+
+                    <!-- Card 1 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 shadow-sm border-0 text-center p-3">
+                            <img src="img/Edit Square1.png" class="mx-auto mb-3" width="70" alt="">
+                            <h5 class="fw-bold">Content Marketer</h5>
+                            <p class="text-muted">
+                                Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo
+                                vestibulum at orci.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 shadow-sm border-0 text-center p-3">
+                            <img src="img/Edit Square2.png.jpg" class="mx-auto mb-3" width="70" alt="">
+                            <h5 class="fw-bold">SEO Specialist</h5>
+                            <p class="text-muted">
+                                Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo
+                                vestibulum at orci.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 shadow-sm border-0 text-center p-3">
+                            <img src="img/Edit Square3.png.jpg" class="mx-auto mb-3" width="70" alt="">
+                            <h5 class="fw-bold" style="width: 100%;">Social Media Manager</h5>
+                            <p class="text-muted">
+                                Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo
+                                vestibulum at orci.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 shadow-sm border-0 text-center p-3">
+                            <img src="img/Edit Square4.png.jpg" class="mx-auto mb-3" width="70" alt="">
+                            <h5 class="fw-bold">Marketing Analyst</h5>
+                            <p class="text-muted">
+                                Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo
+                                vestibulum at orci.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
             </div>
-            <h1>Lorem ipsum dolor sit amet consectetur Imperdiet tellus ut ornare pharetra.</h1>
-            <div class="section_4_box1">
-                <div class="Content_Marketer">
-                    <div class="Content_Marketer_1">
-                        <img src="img/Edit Square1.png" alt="">
+        </section>
 
-                    </div>
-                    <h2>Content Marketer</h2>
-                    <div class="Content_Marketer_2">Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare
-                        pharetra leo vestibulum at orci.</div>
-                </div>
-                <div class="Content_Marketer">
-                    <div class="Content_Marketer_1">
-                        <img src="img/Edit Square2.png.jpg" alt="">
-
-                    </div>
-                    <h2>SEO Specialist</h2>
-                    <div class="Content_Marketer_2">Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare
-                        pharetra leo vestibulum at orci.</div>
-                </div>
-                <div class="Content_Marketer">
-                    <div class="Content_Marketer_1">
-                        <img src="img/Edit Square3.png.jpg" alt="">
-
-                    </div>
-                    <h2 style="width: 200px;">Social Media Manager</h2>
-                    <div class="Content_Marketer_2">Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare
-                        pharetra leo vestibulum at orci.</div>
-                </div>
-                <div class="Content_Marketer">
-                    <div class="Content_Marketer_1">
-                        <img src="img/Edit Square4.png.jpg" alt="">
-
-                    </div>
-                    <h2>Marketing Analyst</h2>
-                    <div class="Content_Marketer_2">Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare
-                        pharetra leo vestibulum at orci.</div>
-                </div>
-            </div>
-
-        </div>
         <!-- section_4 end -->
         <!-- section_5 start -->
-        <div class="section_5">
-            <div class="section_5_content">
-
-          
-            <div class="section_5_left">
-                <div class="get_certified">
-                    <h1>Get Certified</h1>
-                    <div class="get_certified_1">Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare
-                        pharetra leo vestibulum at orci.</div>
-
-                </div>
-                <div class="Official_verifie_main">
-                    <div class="Official_verifie">
-                        <div class="Official_verifie_image">
-                            <img src="img/1.png" alt="">
-
+        <section class="py-5">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <!-- Left Side -->
+                    <div class="col-12 col-lg-6">
+                        <h2 class="fw-bold mb-3">Get Certified</h2>
+                        <p class="text-muted mb-4">
+                            Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare
+                            pharetra leo vestibulum at orci.
+                        </p>
+                        <!-- verified boxes -->
+                        <div class="d-flex gap-3 mb-4">
+                            <img src="img/1.png" width="55" alt="">
+                            <div>
+                                <h5 class="fw-bold">Official and verified</h5>
+                                <p class="text-muted mb-0">
+                                    Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo
+                                    vestibulum at orci.
+                                </p>
+                            </div>
                         </div>
-                        <div class="Official_verifie_1">
-                            <h1>Official and verifie</h1>
-                            <div class="Official_verifie_2">Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut
-                                ornare pharetra leo vestibulum at orci.</div>
 
+                        <div class="d-flex gap-3 mb-4">
+                            <img src="img/Send.png" width="55" alt="">
+                            <div>
+                                <h5 class="fw-bold">Industry Recognised</h5>
+                                <p class="text-muted mb-0">
+                                    Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo
+                                    vestibulum at orci.
+                                </p>
+                            </div>
                         </div>
+
+                        <div class="d-flex gap-3 mb-4">
+                            <img src="img/Activity.png" width="55" alt="">
+                            <div>
+                                <h5 class="fw-bold">Practical Knowledge</h5>
+                                <p class="text-muted mb-0">
+                                    Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo
+                                    vestibulum at orci.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Button -->
+                        <button class="btn btn-primary px-4 py-2 mt-3">
+                            Book Free Class
+                        </button>
 
                     </div>
-                    <div class="Official_verifie">
-                        <div class="Official_verifie_image">
-                            <img src="img/Send.png" alt="">
-
+                    <!-- Right Side -->
+                    <div class="col-12 col-lg-6 text-center">
+                        <div class="p-3">
+                            <img src="img/certificate1.png" class="img-fluid" alt="">
                         </div>
-                        <div class="Official_verifie_1">
-                            <h1>Official and verifie</h1>
-                            <div class="Official_verifie_2">Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut
-                                ornare pharetra leo vestibulum at orci.</div>
-
-                        </div>
-
-                    </div>
-                    <div class="Official_verifie">
-                        <div class="Official_verifie_image">
-                            <img src="img/Activity.png" alt="">
-
-                        </div>
-                        <div class="Official_verifie_1">
-                            <h1>Official and verifie</h1>
-                            <div class="Official_verifie_2">Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut
-                                ornare pharetra leo vestibulum at orci.</div>
-
-                        </div>
-
                     </div>
 
-                </div>
-
-
-            </div>
-            <div class="section_5_right">
-                <div class="Certification_logo">
-                    <img src="img/certificate2.png" alt="">
-                    <div class="Certification_logo_1">
-                        <img src="img/certificate1.png" alt="">
-
-                    </div>
-                    <div class="Certification_logo_2">
-                        <div class="Certification_logo_3"></div>
-
-                    </div>
                 </div>
 
             </div>
-
-         
-    <button class="book_free_cls_1">Book Free Class</button> </div>
-            
-        </div>
+        </section>
         <!-- section_5 end -->
         <!-- section_6 start -->
-        <div class="section_6">
-            <div class="section_4_box">
-                Curriculum of <span>Our Digital Marketing</span>
-            </div>
-            <h1>Lorem ipsum dolor sit amet consectetur Imperdiet tellus ut ornare pharetra.</h1>
-            <div class="section_6_box1">
-                <div class="section_6_box_A">Introduction</div>
-                <div class="section_6_box_B">Case Studies</div>
-                <div class="section_6_box_B">Case Studies</div>
-                <div class="section_6_box_B" style="width: 143px;">Google AdSense</div>
-                <div class="section_6_box_B">SEO Mastery</div>
-                <div class="section_6_box_B" style="width: 146px;">Google Analytics</div>
+        <section class="py-5">
+            <div class="container text-center">
 
-            </div>
-            <div class="section_6_box2">
-                <div class="section_6_box2_left">
-                    <div class="section_6_box2_left_box_1">
-                        <img src="img/section_6_box2_left image.png" alt="">
-                        What is Digital Marketing?
-                    </div>
-                    <div class="section_6_box2_left_box_1" style="width: 386px;">
-                        <img src="img/section_6_box2_left image.png" alt="">
-                        Requirement of Digital Marketing
-                    </div>
-                    <div class="section_6_box2_left_box_1" style="width: 491px;">
-                        <img src="img/section_6_box2_left image.png" alt="">
-                        Digital Marketing for Working Professionals
-                    </div>
-                    <div class="section_6_box2_left_box_1" style="width: 435px;">
-                        <img src="img/section_6_box2_left image.png" alt="">
-                        Job opportunities in Digital Marketing
-                    </div>
-                </div>
-                <div class="section_6_box2_right">
-                    <div class="section_6_box2_left_box_1">
-                        <img src="img/section_6_box2_left image.png" alt="">
-                        Scope of Digital Marketing
-                    </div>
-                    <div class="section_6_box2_left_box_1" style="width: 394px;">
-                        <img src="img/section_6_box2_left image.png" alt="">
-                        Latest Trends in Digital Marketing
-                    </div>
-                    <div class="section_6_box2_left_box_1" style="width: 532px; height: 54px; ">
-                        <img src="img/section_6_box2_left image.png" alt="" style="margin-top: -23px;">
-                        Digital Marketing for Small, Medium, and Large Businesses
-                    </div>
+                <!-- Heading -->
+                <h2 class="fw-bold mb-2">
+                    Curriculum of <span class="text-primary">Our Digital Marketing</span>
+                </h2>
+                <p class="text-muted mb-4">
+                    Lorem ipsum dolor sit amet consectetur Imperdiet tellus ut ornare pharetra.
+                </p>
+
+                <!-- Top Buttons -->
+                <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+                    <button class="btn btn-primary px-4 py-2">Introduction</button>
+                    <button class="btn btn-outline-primary px-4 py-2">Case Studies</button>
+                    <button class="btn btn-outline-primary px-4 py-2">Case Studies</button>
+                    <button class="btn btn-outline-primary px-4 py-2">Google AdSense</button>
+                    <button class="btn btn-outline-primary px-4 py-2">SEO Mastery</button>
+                    <button class="btn btn-outline-primary px-4 py-2">Google Analytics</button>
                 </div>
 
+                <!-- 2-Column Content -->
+                <div class="row text-start g-3">
+
+                    <!-- Left Column -->
+                    <div class="col-12 col-lg-6">
+                        <div class="d-flex align-items-center gap-3 p-3 border rounded">
+                            <img src="img/section_6_box2_left image.png" width="30">
+                            What is Digital Marketing?
+                        </div>
+
+                        <div class="d-flex align-items-center gap-3 p-3 border rounded mt-3">
+                            <img src="img/section_6_box2_left image.png" width="30">
+                            Requirement of Digital Marketing
+                        </div>
+
+                        <div class="d-flex align-items-center gap-3 p-3 border rounded mt-3">
+                            <img src="img/section_6_box2_left image.png" width="30">
+                            Digital Marketing for Working Professionals
+                        </div>
+
+                        <div class="d-flex align-items-center gap-3 p-3 border rounded mt-3">
+                            <img src="img/section_6_box2_left image.png" width="30">
+                            Job Opportunities in Digital Marketing
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="col-12 col-lg-6">
+                        <div class="d-flex align-items-center gap-3 p-3 border rounded">
+                            <img src="img/section_6_box2_left image.png" width="30">
+                            Scope of Digital Marketing
+                        </div>
+
+                        <div class="d-flex align-items-center gap-3 p-3 border rounded mt-3">
+                            <img src="img/section_6_box2_left image.png" width="30">
+                            Latest Trends in Digital Marketing
+                        </div>
+
+                        <div class="d-flex align-items-center gap-3 p-3 border rounded mt-3">
+                            <img src="img/section_6_box2_left image.png" width="30">
+                            Digital Marketing for Small, Medium, and Large Businesses
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Button -->
+                <button class="btn btn-primary px-4 py-2 mt-4">
+                    Download Curriculum
+                </button>
 
             </div>
-            <button class="Download_Curriculum">
-                Download Curriculum
-            </button>
-        </div>
+        </section>
         <!-- section_6 end -->
         <!-- section_7 start -->
-        <div class="section_7">
-            <div class="section_7_content">
+        <section class="py-5">
+            <div class="container text-center">
 
+                <!-- Headings -->
+                <h2 class="fw-bold">Why Learn Digital Marketing</h2>
+                <p class="text-muted mb-5">
+                    Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.
+                </p>
 
-                <h1>Why Learn Digital Marketing</h1>
-                <h2>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.
-                </h2>
-                <div class="section_7_box">
-                    <div class="section_7_box_1">
-                        <div class="section_7_box_image">
-                            <img src="img/section_7_box_1image.png" alt="">
-                        </div>
-                        <h1>Learn From Industry Experts</h1>
-                        <div class="section_7_box_2">
-                            Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
-                            facilisis
-                            dignissim felis.
-                        </div>
+                <!-- Cards Row 1 -->
+                <div class="row g-4">
 
-                    </div>
-                    <div class="section_7_box_1">
-                        <div class="section_7_box_image">
-                            <img src="img/section_7_box_2image.png" alt="">
+                    <!-- Card 1 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="p-4 border rounded h-100">
+                            <img src="img/section_7_box_1image.png" width="70" class="mb-3">
+                            <h5 class="fw-bold">Learn From Industry Experts</h5>
+                            <p class="text-muted mt-2">
+                                Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
+                                facilisis dignissim felis.
+                            </p>
                         </div>
-                        <h1 style="width: 300px;">Structured & Latest Curriculum</h1>
-                        <div class="section_7_box_2">
-                            Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
-                            facilisis
-                            dignissim felis.
-                        </div>
-
-                    </div>
-                    <div class="section_7_box_1">
-                        <div class="section_7_box_image">
-                            <img src="img/section_7_box_3image.png" alt="">
-                        </div>
-                        <h1 style="width: 300px;">Highly-Engaging Live Classes</h1>
-                        <div class="section_7_box_2">
-                            Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
-                            facilisis
-                            dignissim felis.
-                        </div>
-
                     </div>
 
-                </div>
-                <div class="section_7_box" style="margin-top: 20px;">
-                    <div class="section_7_box_1">
-                        <div class="section_7_box_image">
-                            <img src="img/section_7_box_4image.png" alt="">
+                    <!-- Card 2 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="p-4 border rounded h-100">
+                            <img src="img/section_7_box_2image.png" width="70" class="mb-3">
+                            <h5 class="fw-bold">Structured & Latest Curriculum</h5>
+                            <p class="text-muted mt-2">
+                                Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
+                                facilisis dignissim felis.
+                            </p>
                         </div>
-                        <h1>Work on Real Projects</h1>
-                        <div class="section_7_box_2">
-                            Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
-                            facilisis
-                            dignissim felis.
-                        </div>
-
                     </div>
-                    <div class="section_7_box_1">
-                        <div class="section_7_box_image">
-                            <img src="img/section_7_box_5image.png" alt="">
-                        </div>
-                        <h1>100% Job Assistance</h1>
-                        <div class="section_7_box_2">
-                            Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
-                            facilisis
-                            dignissim felis.
-                        </div>
 
-                    </div>
-                    <div class="section_7_box_1">
-                        <div class="section_7_box_image">
-                            <img src="img/section_7_box_6image.png" alt="">
+                    <!-- Card 3 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="p-4 border rounded h-100">
+                            <img src="img/section_7_box_3image.png" width="70" class="mb-3">
+                            <h5 class="fw-bold">Highly-Engaging Live Classes</h5>
+                            <p class="text-muted mt-2">
+                                Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
+                                facilisis dignissim felis.
+                            </p>
                         </div>
-                        <h1>Get Certification</h1>
-                        <div class="section_7_box_2">
-                            Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
-                            facilisis
-                            dignissim felis.
-                        </div>
-
                     </div>
 
                 </div>
-                <button class="book_free_cls_2">
+
+                <!-- Cards Row 2 -->
+                <div class="row g-4 mt-2">
+
+                    <!-- Card 4 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="p-4 border rounded h-100">
+                            <img src="img/section_7_box_4image.png" width="70" class="mb-3">
+                            <h5 class="fw-bold">Work on Real Projects</h5>
+                            <p class="text-muted mt-2">
+                                Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
+                                facilisis dignissim felis.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="p-4 border rounded h-100">
+                            <img src="img/section_7_box_5image.png" width="70" class="mb-3">
+                            <h5 class="fw-bold">100% Job Assistance</h5>
+                            <p class="text-muted mt-2">
+                                Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
+                                facilisis dignissim felis.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="p-4 border rounded h-100">
+                            <img src="img/section_7_box_6image.png" width="70" class="mb-3">
+                            <h5 class="fw-bold">Get Certification</h5>
+                            <p class="text-muted mt-2">
+                                Lorem ipsum dolor sit amet consectetur. Vitae suspendisse pellentesque amet porttitor
+                                facilisis dignissim felis.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Button -->
+                <button class="btn btn-primary px-4 py-2 mt-4">
                     Book Free Class
                 </button>
-            </div>
 
-        </div>
+            </div>
+        </section>
         <!-- section_7 end  -->
         <!-- section_8 start -->
-        <div class="section_8">
-            <div class="section_8_box1">
-                What Our Students <span>Are Saying!</span>
+        <section class="py-5">
+            <div class="container text-center">
+
+                <!-- Heading -->
+                <h2 class="fw-bold mb-2">
+                    What Our Students <span class="text-primary">Are Saying!</span>
+                </h2>
+                <p class="text-muted mb-5">
+                    Lorem ipsum dolor sit amet consectetur Imperdiet tellus ut ornare pharetra.
+                </p>
+
+                <!-- Testimonials -->
+                <div class="row g-4 justify-content-center">
+
+                    <!-- Card 1 -->
+                    <div class="col-12 col-md-6">
+                        <div class="p-4 border rounded">
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <img src="img/Matt Cannon.png" width="60" class="rounded-circle">
+                                <div class="text-start">
+                                    <h5 class="mb-1 fw-bold">Matt Cannon</h5>
+                                    <small class="text-muted">September 1, 2023</small>
+                                </div>
+                            </div>
+                            <p class="text-muted">
+                                Lorem ipsum dolor sit amet consectetur. Arcu nisi diam eget id turpis donec et morbi.
+                                Sit eu nisl non scelerisque vestibulum pulvinar. Condimentum massa bibendum pretium.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-12 col-md-6">
+                        <div class="p-4 border rounded">
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <img src="img/Matt Cannon1.png" width="60" class="rounded-circle">
+                                <div class="text-start">
+                                    <h5 class="mb-1 fw-bold">Matt Cannon</h5>
+                                    <small class="text-muted">September 1, 2023</small>
+                                </div>
+                            </div>
+                            <p class="text-muted">
+                                Lorem ipsum dolor sit amet consectetur. Arcu nisi diam eget id turpis donec et morbi.
+                                Sit eu nisl non scelerisque vestibulum pulvinar. Condimentum massa bibendum pretium.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CTA BOX -->
+                <div class="position-relative mt-5 p-5 border rounded bg-light">
+
+                    <div class="position-absolute top-0 start-0 translate-middle">
+                        <img src="img/Your_Course1.png" width="100">
+                    </div>
+
+                    <h2 class="fw-bold mt-3">
+                        Are You Ready To Start <span class="text-primary">Your Course?</span>
+                    </h2>
+
+                    <p class="text-muted mb-4">
+                        Lorem ipsum dolor sit amet consectetur. Arcu nisi diam eget id
+                        <span class="text-primary fw-semibold">turpis donec et morbi.</span>
+                    </p>
+
+                    <button class="btn btn-primary px-4 py-2">
+                        Book Free Class
+                    </button>
+
+                    <div class="position-absolute top-0 end-0 translate-middle">
+                        <img src="img/Your_Course2.png" width="100">
+                    </div>
+
+                </div>
+
             </div>
-            <h1>Lorem ipsum dolor sit amet consectetur Imperdiet tellus ut ornare pharetra.</h1>
-            <div class="section_8_box2">
-                <div class="section_8_box_a">
-                    <div class="section_8_box_b">
-                        <div class="Matt_Cannon">
-                            <img src="img/Matt Cannon.png" alt="">
-                        </div>
-                        <div class="Matt_Cannon_box">
-                            <h3>Matt Cannon</h3>
-                            <h4>September 1, 2023</h4>
-
-                        </div>
-                    </div>
-                    <div class="section_8_box3">
-                        Lorem ipsum dolor sit amet consectetur. Arcu nisi diam eget id turpis donec et morbi. Sit eu
-                        nisl non scelerisque vestibulum pulvinar. Condimentum massa bibendum pretium tincidunt sed vel.
-                    </div>
-                </div>
-                <div class="section_8_box_a">
-                    <div class="section_8_box_b">
-                        <div class="Matt_Cannon">
-                            <img src="img/Matt Cannon1.png" alt="">
-                        </div>
-                        <div class="Matt_Cannon_box">
-                            <h3>Matt Cannon</h3>
-                            <h4>September 1, 2023</h4>
-
-                        </div>
-                    </div>
-                    <div class="section_8_box3">
-                        Lorem ipsum dolor sit amet consectetur. Arcu nisi diam eget id turpis donec et morbi. Sit eu
-                        nisl non scelerisque vestibulum pulvinar. Condimentum massa bibendum pretium tincidunt sed vel.
-                    </div>
-                </div>
-            </div>
-            <div class="section_8_box4">
-                <div class="Your_Course_left">
-                    <img src="img/Your_Course1.png" alt="">
-                </div>
-                <div class="Your_Course">
-                    Are You Ready To Start<span>Your Course?</span>
-                </div>
-                <div class="Your_Course_1">
-                    Lorem ipsum dolor sit amet consectetur. Arcu nisi diam eget id <span>turpis donec et morbi.</span>
-                </div>
-                <button class="Book_Free_button">
-                    Book Free Class
-                </button>
-                <div class="Your_Course_right">
-                    <img src="img/Your_Course2.png" alt="">
-                </div>
-            </div>
-
-
-        </div>
+        </section>
         <!-- section_8 end  -->
         <!-- section_9  start -->
-        <div class="section_9">
-            <div class="Digital_Marketing_Course ">
-                Digital Marketing Course <span>FAQs</span>
-            </div>
-            <h2>Lorem ipsum dolor sit amet consectetur Imperdiet tellus ut ornare pharetra.</h2>
-            <div class="section_9_box1">
-                <div class="section_9_box_a">What is website development?</div>
-                <div class="section_9_box2"> Lorem ipsum dolor sit amet consectetur. Mattis id rhoncus non fermentum
-                    quam duis faucibus blandit. Non suscipit quis sed et mus nisl lacinia massa. Dignissim in adipiscing
-                    amet nisi eu semper augue. Amet dignissim blandit mi amet felis et malesuada. Sit.</div>
-                <div class="section_9_box3"></div>
-            </div>
-            <div class="section_9_box4">
-                <h1>What is website development?</h1>
-                <i class="fa-solid fa-plus" style="font-size: 18px; color: #43505B;"></i>
-            </div>
-            <div class="section_9_box4">
-                <h1>What is website development?</h1>
-                <i class="fa-solid fa-plus" style="font-size: 18px; color: #43505B;"></i>
-            </div>
-            <div class="section_9_box4">
-                <h1>What is website development?</h1>
-                <i class="fa-solid fa-plus" style="font-size: 18px; color: #43505B;"></i>
-            </div>
-            <button class="Course_button">
-                Book Free Class
-            </button>
+        <div class="container py-5">
 
+            <h2 class="text-center fw-bold mb-2">
+                Digital Marketing Course <span class="text-warning">FAQs</span>
+            </h2>
+
+            <p class="text-center text-secondary mb-4" style="max-width: 650px; margin:auto;">
+                Lorem ipsum dolor sit amet consectetur Imperdiet tellus ut ornare pharetra.
+            </p>
+
+            <div class="accordion" id="faqAccordion">
+
+                <!-- FAQ 1 -->
+                <div class="accordion-item mb-3 shadow-sm rounded">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            What is website development?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Lorem ipsum dolor sit amet consectetur. Mattis id rhoncus non fermentum
+                            quam duis faucibus blandit. Non suscipit quis sed et mus nisl lacinia massa.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="accordion-item mb-3 shadow-sm rounded">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq2">
+                            What is website development?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Lorem ipsum dolor sit amet consectetur. Mattis id rhoncus non fermentum.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="accordion-item mb-3 shadow-sm rounded">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq3">
+                            What is website development?
+                        </button>
+                    </h2>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Lorem ipsum dolor sit amet consectetur. Mattis id rhoncus non fermentum.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-4">
+                <button class="btn btn-warning px-4 py-2 fw-semibold">
+                    Book Free Class
+                </button>
+            </div>
 
         </div>
+
         <!-- section_9  end -->
         <!-- section_10  start -->
-        <div class="section_10">
-            <div class="section_10_box1">
+        <div class="container py-5">
+
+            <h2 class="text-center fw-bold mb-4 section10-title">
                 Top Companies Hiring Digital Marketing in India
-            </div>
-            <div class="section_10_box2">
-                <img src="img/section_10.png" alt="">
+            </h2>
+
+            <div class="text-center">
+                <img src="img/section_10.png" class="img-fluid section10-img" alt="">
             </div>
 
         </div>
         <!-- section_10  end -->
         <!--section_11 start  -->
-        <div class="section_11">
-            <div class="section_11_box1">
-                <img src="img/logo_black 2.png" alt="">
+        <div class="section_11 py-5" style="background-color: #031b32;">
+
+            <div class="container text-center">
+
+                <!-- Logo -->
+                <div class="mb-3">
+                    <img src="img/logo_black 2.png" class="img-fluid" style="max-width: 180px;" alt="">
+                </div>
+
+                <!-- Description -->
+                <p class="mx-auto mb-4" style="max-width: 600px; color:#475569; font-size: 16px;">
+                    Lorem ipsum dolor sit amet consectetur. Mattis id rhoncus non fermentum quam
+                    <span style="font-weight:600;">
+                        duis faucibus blandit. Non suscipit quis sed et mus nisl lacinia massa
+                    </span>
+                </p>
+
+                <!-- Divider Line -->
+                <div class="mx-auto mb-3" style="height: 1px; background-color:#E2E8F0; width:100%;"></div>
+
+                <!-- Footer Text -->
+                <p class="fw-semibold text-secondary mb-0">
+                    All rights reserved by WsCube Tech
+                </p>
+
             </div>
-            <div class="section_11_box2">
-                Lorem ipsum dolor sit amet consectetur. Mattis id rhoncus non fermentum quam <span>duis faucibus
-                    blandit. Non suscipit quis sed et mus nisl lacinia massa</span>
-            </div>
-            <div class="section_11_box3"></div>
-            <div class="section_11_box4">All rights reserved by WsCube Tech</div>
 
         </div>
+
+
         <!--section_11 end  -->
-
-
-
-
     </section>
 
     <!-- section end -->
